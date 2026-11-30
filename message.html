@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言分享</title>
+    <link rel="stylesheet" href="message.css">
+</head>
+<body>
+    <header>
+        <h1>校园读书分享站</h1>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="book.html">好书推荐</a>
+            <a href="message.html">留言分享</a>
+        </nav>
+        <button id="darkBtn">切换深色模式</button>
+    </header>
+    <main>
+        <h2>📝 读书留言板</h2>
+        <div class="form-box">
+            <label>你的昵称：</label>
+            <input type="text" id="username" placeholder="请输入昵称">
+            <label>读书感想：</label>
+            <textarea id="msg" placeholder="写下你的阅读感受..."></textarea>
+            <button id="submitBtn">提交留言</button>
+        </div>
+        <div class="msg-title">大家的留言：</div>
+        <div id="msgList"></div>
+    </main>
+    <footer>
+    <p>李仁武 20251091103</p>
+</footer>
+    <script src="message.js"></script>
+</body>
+</html>
